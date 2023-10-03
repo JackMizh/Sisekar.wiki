@@ -1,29 +1,7 @@
 <h1 align="center">[[https://media1.giphy.com/media/YveN69j7YDHnETC5Rg/giphy.gif?cid=790b7611b655d6cdab9bf3620da847bd76cc7c8352869d15&rid=giphy.gif|alt="Logo OpenSID"|height=100px|width=100px]]<br>Panduan OpenSID</h1>
 
 ### OpenSID
-- [[Home]]
-- [[Tanya Jawab]]
-
-### Install dan Update
-* [[Persiapan Install OpenSID]]
-* [[Install OpenSID]]
-* [[Install OpenSID Baru]]
-* [[Update OpenSID]]
-* [[Pengaturan .htaccess]]
-* [[Memasang Jaringan Lokal]]
-* [[Install OpenSID Online]]
-* [[Cara Install OpenSID API]]
-* [[Cara Update OpenSID API]]
-* [[Tanya Jawab Install dan Update]]
-* [[Website OpenSID Demo Mode]]
-
-### [[Database]]
-* [Ekspor Database](Database)
-* [[Impor Data Kependudukan]]
-* [[Impor BIP]]
-* [[Backup dan Restore]]
-* [Migrasi DB](Database)
-* [Sinkronasi DB OpenDK](Sinkronasi-DB-OpenDK)
+- [[Handbook Website Sisekar]]
 
 ## **[[Halaman Website]]**
 **[[Utama]]**<br>
